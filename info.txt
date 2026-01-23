@@ -1,0 +1,70 @@
+Kurz: Repository (Repo) = Code + Issues + PRs + History. Project = Planung/Board zur Verwaltung von Aufgaben, die aus Issues/PRs/Notizen bestehen. Items = die Einträge in einem Project (Issues, Pull Requests, Notizen / Draft-Issues).
+
+Wichtige Konzepte
+
+Repository (Repo)
+
+Enthält Quellcode, Commits, Branches, Releases, README.
+Issues = Aufgaben, Bugs, Feature‑Requests. Kann man zuweisen, mit Labels und Milestones versehen.
+Pull Requests (PRs) = Änderungsvorschläge von Branches; dort Review, Diskussion, Tests.
+Branches = isolierte Entwicklungszweige (z. B. feature/xyz).
+Actions = CI/CD (Tests, Build, Deployment).
+Wiki / Discussions = zusätzliche Dokumentation / Team‑Kommunikation.
+Project (neuere GitHub Projects / “Projects (beta)”)
+
+Visualisiert Arbeit (Board, Tabellen, Roadmap‑Views).
+Items = Issues, Pull Requests oder freie Notizen (Cards). Ein Item repräsentiert eine Aufgabe/Arbeitseinheit.
+Automationen: Items automatisch verschieben, wenn Issue offen/geschlossen oder PR gemerged wird.
+Mehrere Ansichten (Kanban, Tabelle, Roadmap).
+Items — was genau sind sie?
+
+Issue: standardisierte Aufgabe mit Beschreibung, Assignees, Labels.
+Pull Request: Arbeitsstand, der später gemerged wird.
+Note / Draft Issue: schnelle Karte ohne Issue-Nummer, nützlich für Ideen oder temporäre Tasks.
+Ein Item kann mit einem Issue/PR verlinkt sein — dann spiegelt es Statusänderungen.
+Empfohlener Team‑Workflow (konkrete Schritte)
+
+Repo anlegen (oder Team einrichten / Organisation erstellen).
+Kollaborator*innen / Teams hinzufügen und Berechtigungen setzen (Admin, Maintain, Write, Triage, Read).
+Issues erstellen für jede Aufgabe (Titel, Beschreibung, Schritte, Akzeptanzkriterien).
+Project erstellen und Issues als Items hinzufügen; Spalten/Status definieren (z. B. Backlog, In Progress, Review, Done).
+Für jede Issue einen Branch anlegen:
+git clone <url>
+git checkout -b feature/issue-123-mein-task
+Lokal entwickeln, committen, pushen:
+git add .
+git commit -m "issue #123: kurze Beschreibung"
+git push -u origin feature/issue-123-mein-task
+PR öffnen, Reviewer zuweisen, CI laufen lassen (Actions).
+Review durchführen, Änderungen einfordern bis PR genehmigt ist.
+Merge (ggf. Squash/Merge) und Issue schließen. Project‑Item wird per Automation verschoben.
+Optional: Release erstellen, Tag setzen.
+Nützliche Praktiken / Einstellungen für Teams
+
+Branch‑Protection: erfordert Reviews, Passing CI, keine direkten pushes auf main.
+CODEOWNERS: definiert automatische Reviewer für bestimmte Pfade.
+Issue- und PR-Templates: standardisieren Beschreibungen (Bug vs Feature).
+Labels & Milestones: priorisieren und gruppieren Issues.
+Automationen im Project: z. B. "When PR merged → move card to Done".
+Forks vs Branches: externe Contributor -> Fork + PR; internes Team -> Branch im selben Repo.
+Discussions / Wiki für Architekturentscheidungen, Onboarding.
+Beispiele für Automatisierung / Verknüpfungen
+
+Commit- oder PR‑Beschreibung: "Closes #12" schließt Issue #12 automatisch beim Merge.
+Project‑Item aus Issue erzeugen: beim Erstellen eines Issues kannst du es direkt einem Project hinzufügen.
+Pull Request linked to Issue: markiert Arbeitsschritte in Project automatisch.
+Konkrete Start‑To‑Dos für dich und dein Team
+
+Entscheide: persönliches Repo + Kollaborator*innen oder Organisation mit Teams (empfohlen für mehrere Repositories).
+Erstelle Issue‑Vorlagen und PR‑Vorlagen.
+Lege ein Project an (Board oder Tabelle) und erstelle Spalten (Backlog, In Progress, Review, Done).
+Erstelle ein paar Issues (Aufgaben) und füge sie dem Project hinzu.
+Richte Branch‑Protection und CI (GitHub Actions) ein.
+Lade Teammitglieder ein und weise Rollen zu.
+Möchtest du, dass ich dir helfe bei einem der folgenden Punkte?
+
+Ein Project/Board für dieses Repo vorschlagen und strukturieren.
+Issue-/PR‑Templates und Labels vorschlagen (ich kann Beispiele schreiben).
+Schritt‑für‑Schritt Anleitung zum Einrichten von Branch‑Protection und Actions.
+Kurze Anleitung, wie du Teammitglieder/Teams in einer Organization hinzufügst.
+Welche Variante möchtest du? Arbeitest du in einer persönlichen Repository‑Umgebung oder in einer GitHub Organization?
