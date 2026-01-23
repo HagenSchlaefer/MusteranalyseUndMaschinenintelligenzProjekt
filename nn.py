@@ -1,4 +1,7 @@
+#nn.py
+
 import numpy as np
+import math
 
 class NN_Layer:
     def __init__(self, n_inputs, n_neurons):
@@ -30,6 +33,7 @@ class MyNN():
         x = self.output_Layer.forward(x)
         return x
 
+print(math.e)
 
 ########################################################################################
                  #Test
