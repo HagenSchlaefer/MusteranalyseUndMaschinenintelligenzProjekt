@@ -1,11 +1,5 @@
 import numpy as np
 
-np.random.seed(0)
-
-X = [[1, 2, 3, 2.5],
-     [2.0, 5.0, -1.0, 2.0],
-     [-1.5, 2.7, 3.3, -0.8]]
-
 class NN_Layer:
     def __init__(self, n_inputs, n_neurons):
         self.weights = 0.10 * np.random.randn(n_inputs, n_neurons)
@@ -20,7 +14,7 @@ class Activation:
         return self.output
 
 
-class MeinNetz():
+class MyNN():
     def __init__(self, n_inputs, n_outputs, n_neurons, n_hidden):
         self.input_Layer =NN_Layer(n_inputs, n_neurons)
         self.hidden_Layers = []
@@ -41,8 +35,11 @@ class MeinNetz():
                  #Test
 ########################################################################################
 
+X = [[1, 2, 3, 2.5],
+     [2.0, 5.0, -1.0, 2.0],
+     [-1.5, 2.7, 3.3, -0.8]]
 
-net = MeinNetz(4,5,5,2)
+net = MyNN(4,5,5,2)
 output = net.forward(X)
 print(output)
 
